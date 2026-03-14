@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">MarksMate Logo</title>
+  <desc id="desc">Blue rounded-square logo with a graduation cap and shield motif.</desc>
+  <rect width="512" height="512" rx="112" fill="#2563eb" />
+  <circle cx="256" cy="188" r="132" fill="#ffffff" opacity=".1" />
+  <path d="M256 96 104 164l152 67.6L378 178v80h26V164Zm-78 151.2V304c0 41.6 27.2 83.2 78 108 50.8-24.8 78-66.4 78-108v-56.8l-78 34.7Z" fill="#fff" />
+</svg>
